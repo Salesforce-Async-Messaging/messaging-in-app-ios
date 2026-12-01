@@ -50,7 +50,7 @@ No dedicated example file. This is a `UIConfiguration` property.
 
 BEFORE generating any code, fetch this example to see how configuration properties
 are set in context:
-`https://raw.githubusercontent.com/Salesforce-Async-Messaging/messaging-in-app-ios/master/examples/Shared/Settings/Sections/FileTypeManagement/FileTypeSettings.swift`
+`https://raw.githubusercontent.com/Salesforce-Async-Messaging/messaging-in-app-ios/master/examples/Shared/Settings/Sections/AttachmentManagement/AttachmentSettings.swift`
 
 ### What to configure
 

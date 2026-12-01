@@ -37,6 +37,7 @@ struct UIKitMIAW: UIViewControllerRepresentable {
         let uiReplacementStore: UIReplacementStore = UIReplacementStore()
         let remoteLocaleStore: RemoteLocaleStore = RemoteLocaleStore()
         let conversationManagementStore: ConversationManagementStore = ConversationManagementStore()
+        let attachmentStore: AttachmentStore = AttachmentStore()
 
         let uiConfiguration: UIConfiguration
         var messagingSessionWidget: MessagingSessionWidget?
@@ -57,7 +58,8 @@ struct UIKitMIAW: UIViewControllerRepresentable {
 
             uiConfiguration.conversationOptionsConfiguration = ConversationOptionsConfiguration(allowEndChat: configurationStore.enableEndSessiontUI)
             uiConfiguration.transcriptConfiguration = TranscriptConfiguration(allowTranscriptDownload: configurationStore.enableTranscriptUI)
-            uiConfiguration.attachmentConfiguration = AttachmentConfiguration(endUserToAgent: configurationStore.enableAttachmentUI)
+            uiConfiguration.attachmentConfiguration = AttachmentConfiguration(endUserToAgent: configurationStore.enableAttachmentUI,
+                                                                              allowedFileTypes: attachmentStore.allowedFileTypes)
 
             GlobalCoreDelegateHandler.shared.registerDelegates(CoreFactory.create(withConfig: uiConfiguration))
             super.init(nibName: nil, bundle: nil)

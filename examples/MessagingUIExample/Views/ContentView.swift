@@ -42,6 +42,7 @@ struct MIAW: View {
     @StateObject var configStore: MIAWConfigurationStore = MIAWConfigurationStore()
     @StateObject var uiReplacementStore: UIReplacementStore = UIReplacementStore()
     @StateObject var remoteLocaleStore: RemoteLocaleStore = RemoteLocaleStore()
+    @StateObject var attachmentStore: AttachmentStore = AttachmentStore()
 
     var body: some View {
         let config = UIConfiguration(configuration: configStore.config,
@@ -51,7 +52,8 @@ struct MIAW: View {
 
         config.conversationOptionsConfiguration = ConversationOptionsConfiguration(allowEndChat: configStore.enableEndSessiontUI)
         config.transcriptConfiguration = TranscriptConfiguration(allowTranscriptDownload: configStore.enableTranscriptUI)
-        config.attachmentConfiguration = AttachmentConfiguration(endUserToAgent: configStore.enableAttachmentUI)
+        config.attachmentConfiguration = AttachmentConfiguration(endUserToAgent: configStore.enableAttachmentUI,
+                                                                 allowedFileTypes: attachmentStore.allowedFileTypes)
 
         return Interface(config,
                          preChatFieldValueProvider: GlobalCoreDelegateHandler.shared.prePopulatedPreChatProvider.closure,
