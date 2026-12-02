@@ -83,7 +83,7 @@ Start a new conversation with customers from your iOS mobile app. Custom brandin
 - [Conversation Management](./examples/Shared/Settings/Sections/ConversationManagement/ConversationManagementSettings.swift) - Close conversations and end sessions.
 - [Conversation Picker](./examples/Shared/Settings/Sections/ConversationManagement/ConversationPicker.swift) - List and select conversations.
 - [Database Management](./examples/Shared/Settings/Sections/DatabaseManagement/DatabaseManagementSettings.swift) - Clear local storage.
-- [File Type Management](./examples/Shared/Settings/Sections/FileTypeManagement/FileTypeSettings.swift) - Configure allowed attachment file types.
+- [Attachment Settings](./examples/Shared/Settings/Sections/AttachmentManagement/AttachmentSettings.swift) - Configure max file size and allowed attachment file types per category, with sync from remote config.
 - [Logging](./examples/Shared/Settings/Sections/Logging/LoggingSettings.swift) - Enable/disable debug logging.
 - [Remote Locale](./examples/Shared/Settings/Sections/RemoteLocale/RemoteLocaleSettings.swift) - Map device locales to server locales.
 

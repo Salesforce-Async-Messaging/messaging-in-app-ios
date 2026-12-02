@@ -25,6 +25,7 @@ struct SettingsForm: View {
     static var delegateManagementStore: DelegateManagementStore = DelegateManagementStore()
     static var remoteLocaleMapStore: RemoteLocaleStore = RemoteLocaleStore()
     static var uiReplacementStore: UIReplacementStore = UIReplacementStore()
+    static var attachmentStore: AttachmentStore = AttachmentStore()
 
     @State private var toast: Toast?
 
@@ -38,6 +39,7 @@ struct SettingsForm: View {
         delegateManagementStore.reset()
         remoteLocaleMapStore.reset()
         uiReplacementStore.reset()
+        attachmentStore.reset()
 
         CoreFactory.create(withConfig: configStore.config).destroyStorage(andAuthorization: true) { _ in }
     }
@@ -59,6 +61,7 @@ struct SettingsForm: View {
             ReplacementSettings()
             UIOverrideSettings()
             LoggingSettings()
+            AttachmentSettings(toast: $toast) { Self.configStore.config }
         }
         .wrappedKeyboardDismiss()
         .navigationTitle(Self.title)
