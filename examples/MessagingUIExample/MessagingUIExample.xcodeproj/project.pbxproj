@@ -7,7 +7,6 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		0440A2442C18B2E400A1B6A3 /* Swift-InAppMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 0440A2432C18B2E400A1B6A3 /* Swift-InAppMessaging */; };
 		04AA478D2ED0DC8900BA10F6 /* MessagingSessionWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04AA478A2ED0DC8900BA10F6 /* MessagingSessionWidget.swift */; };
 		04AA478E2ED0DC8900BA10F6 /* WidgetViewController+ConversationClientDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04AA478B2ED0DC8900BA10F6 /* WidgetViewController+ConversationClientDelegate.swift */; };
 		04AA478F2ED0DC8900BA10F6 /* MessagingSessionWidgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04AA478C2ED0DC8900BA10F6 /* MessagingSessionWidgetView.swift */; };
@@ -17,7 +16,8 @@
 		27B2C73B2A30E77300DC6740 /* MessagingUIExampleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27B2C7392A30E77300DC6740 /* MessagingUIExampleApp.swift */; };
 		27B2C73C2A30E77300DC6740 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27B2C73A2A30E77300DC6740 /* ContentView.swift */; };
 		27B2C74A2A30E7DC00DC6740 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 27B2C7492A30E7DC00DC6740 /* Localizable.strings */; };
-		F2448A162FA26A2A00F79668 /* SMIMultimediaCore in Frameworks */ = {isa = PBXBuildFile; productRef = F2448A152FA26A2A00F79668 /* SMIMultimediaCore */; };
+		F225BAE430C99CD500458471 /* Swift-InAppMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = F225BAE330C99CD500458471 /* Swift-InAppMessaging */; };
+		F225BAEA30C99D1200458471 /* SMIMultimediaCore in Frameworks */ = {isa = PBXBuildFile; productRef = F225BAE930C99D1200458471 /* SMIMultimediaCore */; };
 		F2665FE52CB819820044B7BF /* ConnectionEnvironment+Example.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2665FE42CB819820044B7BF /* ConnectionEnvironment+Example.swift */; };
 		F27FB55C2CB45B2500E243B4 /* UIKitMIAW.swift in Sources */ = {isa = PBXBuildFile; fileRef = F27FB55B2CB45B2500E243B4 /* UIKitMIAW.swift */; };
 		F2BFC19E2CAEDE1E000B97C0 /* SettingsForm.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2BFC1782CAEDE1E000B97C0 /* SettingsForm.swift */; };
@@ -56,10 +56,10 @@
 			files = (
 				F2DE428E2E09915300C07239 /* SmartStore in Frameworks */,
 				F2DE428C2E09915300C07239 /* SalesforceSDKCore in Frameworks */,
+				F225BAE430C99CD500458471 /* Swift-InAppMessaging in Frameworks */,
 				F2DE42882E09915300C07239 /* SalesforceAnalytics in Frameworks */,
 				F2DE428A2E09915300C07239 /* SalesforceSDKCommon in Frameworks */,
-				0440A2442C18B2E400A1B6A3 /* Swift-InAppMessaging in Frameworks */,
-				F2448A162FA26A2A00F79668 /* SMIMultimediaCore in Frameworks */,
+				F225BAEA30C99D1200458471 /* SMIMultimediaCore in Frameworks */,
 				F2DE42862E09915300C07239 /* MobileSync in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -133,13 +133,13 @@
 			);
 			name = MessagingUIExample;
 			packageProductDependencies = (
-				0440A2432C18B2E400A1B6A3 /* Swift-InAppMessaging */,
 				F2DE42852E09915300C07239 /* MobileSync */,
 				F2DE42872E09915300C07239 /* SalesforceAnalytics */,
 				F2DE42892E09915300C07239 /* SalesforceSDKCommon */,
 				F2DE428B2E09915300C07239 /* SalesforceSDKCore */,
 				F2DE428D2E09915300C07239 /* SmartStore */,
-				F2448A152FA26A2A00F79668 /* SMIMultimediaCore */,
+				F225BAE330C99CD500458471 /* Swift-InAppMessaging */,
+				F225BAE930C99D1200458471 /* SMIMultimediaCore */,
 			);
 			productName = MessagingUIExample;
 			productReference = 27B2C6D02A30E3AD00DC6740 /* MessagingUIExample.app */;
@@ -170,9 +170,9 @@
 			);
 			mainGroup = 27B2C6C72A30E3AD00DC6740;
 			packageReferences = (
-				0440A2422C18B2E300A1B6A3 /* XCRemoteSwiftPackageReference "Swift-Package-InAppMessaging" */,
 				F2DE42842E09915300C07239 /* XCRemoteSwiftPackageReference "SalesforceMobileSDK-iOS-SPM" */,
-				F2448A142FA26A2A00F79668 /* XCRemoteSwiftPackageReference "SMIMultimediaCore-iOS" */,
+				F225BAE230C99CD500458471 /* XCRemoteSwiftPackageReference "Swift-Package-InAppMessaging" */,
+				F225BAE830C99D1200458471 /* XCRemoteSwiftPackageReference "SMIMultimediaCore-iOS" */,
 			);
 			productRefGroup = 27B2C6D12A30E3AD00DC6740 /* Products */;
 			projectDirPath = "";
@@ -418,20 +418,20 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		0440A2422C18B2E300A1B6A3 /* XCRemoteSwiftPackageReference "Swift-Package-InAppMessaging" */ = {
+		F225BAE230C99CD500458471 /* XCRemoteSwiftPackageReference "Swift-Package-InAppMessaging" */ = {
 			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/Salesforce-Async-Messaging/Swift-Package-InAppMessaging.git";
+			repositoryURL = "https://github.com/Salesforce-Async-Messaging/Swift-Package-InAppMessaging";
 			requirement = {
 				kind = exactVersion;
-				version = 1.13.3;
+				version = 1.13.4;
 			};
 		};
-		F2448A142FA26A2A00F79668 /* XCRemoteSwiftPackageReference "SMIMultimediaCore-iOS" */ = {
+		F225BAE830C99D1200458471 /* XCRemoteSwiftPackageReference "SMIMultimediaCore-iOS" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/Salesforce-Async-Messaging/SMIMultimediaCore-iOS.swift";
 			requirement = {
 				kind = exactVersion;
-				version = 1.13.3;
+				version = 1.13.4;
 			};
 		};
 		F2DE42842E09915300C07239 /* XCRemoteSwiftPackageReference "SalesforceMobileSDK-iOS-SPM" */ = {
@@ -445,14 +445,14 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		0440A2432C18B2E400A1B6A3 /* Swift-InAppMessaging */ = {
+		F225BAE330C99CD500458471 /* Swift-InAppMessaging */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 0440A2422C18B2E300A1B6A3 /* XCRemoteSwiftPackageReference "Swift-Package-InAppMessaging" */;
+			package = F225BAE230C99CD500458471 /* XCRemoteSwiftPackageReference "Swift-Package-InAppMessaging" */;
 			productName = "Swift-InAppMessaging";
 		};
-		F2448A152FA26A2A00F79668 /* SMIMultimediaCore */ = {
+		F225BAE930C99D1200458471 /* SMIMultimediaCore */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = F2448A142FA26A2A00F79668 /* XCRemoteSwiftPackageReference "SMIMultimediaCore-iOS" */;
+			package = F225BAE830C99D1200458471 /* XCRemoteSwiftPackageReference "SMIMultimediaCore-iOS" */;
 			productName = SMIMultimediaCore;
 		};
 		F2DE42852E09915300C07239 /* MobileSync */ = {
