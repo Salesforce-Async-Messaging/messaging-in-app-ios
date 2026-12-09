@@ -18,6 +18,8 @@ Start a new conversation with customers from your iOS mobile app. Custom brandin
 
 ## Enhanced Chat Samples
 
+### NOTE: The Custom Core Example project has been removed from the workspace but is still available by opening the project file directly [here](./examples/MessagingCoreExample).
+
 #### Core Feature Samples
 
 - [Hidden Pre-Chat](./examples/Shared/Delegates/CoreDelegate/GlobalCoreDelegateHandler+HiddenPreChat.swift) - Automatically send pre-chat values without prompting the user.
